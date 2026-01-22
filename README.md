@@ -41,6 +41,7 @@ It includes a black-and-white **spinning torus (donut)** using parametric equati
 
 Step-by-step guide to get started:
 
+
 ```bash
 # Clone the repository
 git clone https://github.com/yourusername/blackwhite-donut.git
@@ -53,3 +54,34 @@ pip install manim
 
 # Render the donut animation
 python -m manim -pql donut.py BlackWhiteDonut
+
+🚀 Usage
+
+Run the animation easily:
+
+# Render the donut animation
+python -m manim -pql donut.py BlackWhiteDonut
+
+
+-pql → Preview + low-quality render (fast)
+
+The donut will rotate automatically using ambient camera rotation
+
+🤝 Contributing
+
+Contributions, issues, and feature requests are welcome!
+Feel free to fork the project and submit a pull request.
+
+📄 License
+
+MIT License
+
+Copyright (c) 2026 Shushank
+
+📬 Contact
+
+GitHub: Shushank
+
+Email: Shushank.connects@gmail.com
+
+Made with ❤️ and Python
