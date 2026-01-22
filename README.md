@@ -55,7 +55,9 @@ pip install manim
 # Render the donut animation
 python -m manim -pql donut.py BlackWhiteDonut
 
-🚀 Usage
+---
+
+## 🚀 Usage
 
 Run the animation easily:
 
@@ -67,18 +69,18 @@ python -m manim -pql donut.py BlackWhiteDonut
 
 The donut will rotate automatically using ambient camera rotation
 
-🤝 Contributing
+## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome!
 Feel free to fork the project and submit a pull request.
 
-📄 License
+## 📄 License
 
 MIT License
 
 Copyright (c) 2026 Shushank
 
-📬 Contact
+## 📬 Contact
 
 GitHub: Shushank
 
